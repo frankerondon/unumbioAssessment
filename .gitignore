@@ -11,6 +11,10 @@
 !output/*.html
 !output/*.jpg
 
+# Allow thought-process evidence images to be tracked
+!img/
+!img/*.png
+
 # Python cache
 __pycache__/
 *.py[cod]
